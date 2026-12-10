@@ -1,0 +1,33 @@
+name: Build packages
+
+on:
+  push:
+    branches: [main]
+    paths: ['packages/**']
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y base-devel git
+      - name: Build packages
+        run: |
+          mkdir -p repo
+          cd packages
+          for d in */; do
+            if [ -f "$d/PKGBUILD" ]; then
+              (cd "$d" && makepkg -s --noconfirm)
+            fi
+          done
+          cd ..
+          repo-add repo/polaris.db.tar.gz packages/*/*.pkg.tar.zst || true
+      - name: Upload repo artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: polaris-repo
+          path: repo/

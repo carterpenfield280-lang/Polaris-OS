@@ -1,0 +1,13 @@
+NAME="Polaris"
+PRETTY_NAME="Polaris 0.1"
+ID=polaris
+ID_LIKE=arch
+VERSION="0.1"
+VERSION_ID="0.1"
+VERSION_CODENAME="aurora"
+BUILD_ID="rolling"
+ANSI_COLOR="1;34"
+HOME_URL="https://github.com/carterpenfield280-lang/Polaris-OS"
+SUPPORT_URL="https://github.com/carterpenfield280-lang/Polaris-OS/issues"
+BUG_REPORT_URL="https://github.com/carterpenfield280-lang/Polaris-OS/issues"
+LOGO=polaris

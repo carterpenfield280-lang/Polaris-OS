@@ -1,0 +1,14 @@
+# Build artifacts
+build/lfs/
+build/*.img
+build/*.vdi
+build/*.vmdk
+*.pkg.tar.zst
+*.pkg.tar.xz
+repo/*.db
+repo/*.files
+repo/*.db.tar.gz
+repo/*.files.tar.gz
+
+# Tooling
+*.log
