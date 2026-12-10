@@ -1,4 +1,3 @@
-# Base system
 base
 base-devel
 linux
@@ -6,43 +5,29 @@ linux-firmware
 linux-headers
 mkinitcpio
 mkinitcpio-archiso
-
-# Bootloader
 grub
 efibootmgr
 syslinux
-
-# Filesystem
 btrfs-progs
 dosfstools
 e2fsprogs
 ntfs-3g
-
-# Networking
 networkmanager
 iwd
 dhcpcd
 openssh
-
-# Audio
 pipewire
 pipewire-alsa
 pipewire-pulse
 pipewire-jack
 wireplumber
-
-# Display server
 xorg-server
 xorg-xinit
 wayland
 wayland-protocols
-
-# KDE Plasma
 plasma-meta
 kde-applications-meta
 sddm
-
-# Utilities
 sudo
 nano
 vim
@@ -53,16 +38,11 @@ htop
 fastfetch
 man-db
 man-pages
-
-# Firmware
 intel-ucode
 amd-ucode
-
-# Fonts
 noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 ttf-dejavu
-
-# Polaris branding
-polaris-branding
+memtest86+
+edk2-shell
